@@ -1,0 +1,359 @@
+@font-face  {
+    font-family: "Aeonik";
+    src: url("./fonts/Aeonik-Regular.woff2") format("woff2");
+    font-weight: 100;
+    font-style: normal;
+    font-display: block;
+}
+
+body  {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Aeonik";
+    color: white;
+    background-color: #d21f3c;
+}
+
+footer  {
+    margin-top: auto;
+    background-color: #d21f3c;
+    color: #fff;
+    font-family: 'Aeonik';
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+button  {
+    appearance: none;
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    margin: 0;
+    padding: 0;
+    text-align: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible  {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.header-bar  {
+    margin: 0;
+    display: flex;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 10 / 1;
+    background-color: white;
+    justify-content: center;
+    align-content: center;
+}
+
+.header-bar h1 {
+    margin: 0;
+    justify-content: center;
+    align-content: center;
+    text-transform: uppercase;
+    color: #d21f3c;
+    font-size: 5vw !important;
+    font-family: 'Aeonik';
+    font-weight: 1000;
+}
+
+.reviews  {
+    background: #9c1e33;
+    background: linear-gradient(180deg,rgba(156, 30, 51, 1) 0%, rgba(210, 31, 60, 1) 100%);
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 2fr));
+    gap: 20px;
+    border-bottom: white solid 1px;
+}
+
+.review  {
+    padding: 15px;
+    border-radius: 10px;
+    background-color: white;
+    font-family: 'Aeonik';
+    color: black;
+    box-shadow: 0 0 0 0 black;
+    transition: all 0.5s ease;
+}
+
+.review:hover  {
+    transform: scale(1.1);
+    box-shadow: 0 0 18px 0 black;
+    transition: all 0.5s ease;
+    transition-timing-function: cubic-bezier();
+}
+
+.review h1  {
+    margin: 0;
+    font-size: 30px !important;
+    text-align:left;
+    height: fit-content;
+    border-bottom: 1px solid gray;
+    padding: 0;
+}
+
+.review p {
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+}
+
+.games  {
+    grid-column: span 2;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 250px));
+    grid-template-rows: auto;
+    place-items: center;
+    gap: 15px;
+    background: linear-gradient(90deg,rgb(210, 31, 60) 0%, rgb(133, 20, 39) 15%, rgb(133, 20, 39) 85%, rgb(210, 31, 60) 100%);
+    align-items: start;
+}
+
+.game {
+    position: relative;
+    box-sizing: border-box;
+    width: 280px;
+    height: auto;
+    border-radius: 10px;
+    font-family: 'Aeonik';
+    color: black;
+    text-align: right;
+    filter: drop-shadow(0 0 0 rgba(0, 0, 0, 0));
+    transition: all 0.2s ease-in;
+}
+
+.game img {
+    width: 280px;
+    height: auto;
+    display: block;
+    border-radius: 10px 10px 10px 0;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0);
+    transition: all 0.5s ease;
+    margin-bottom: -42px;
+    position: relative;
+    z-index: 1;
+}
+
+.game-price {
+    width: fit-content;
+    margin-left: auto;
+    padding: 6px 12px;
+    background-color: #d21f3db9;
+    color: white;
+    font-family: 'Aeonik';
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 10px 0 10px 0;
+    position: absolute;
+    top: 100%;
+    z-index: 2;
+}
+.game-play {
+    text-align: center;
+    letter-spacing: 7px;
+    top: 100%;
+    width: 140px;
+    margin-right: auto;
+    padding: 6px 6px;
+    background-color: #5a66e6;
+    color: white;
+    font-family: 'Aeonik';
+    font-size: 20px;
+    font-weight: 1000;
+    border-radius: 0 0 10px 10px;
+}
+.game-play::before { content: "PLAY";}
+
+.game-play-disabled {
+    position: absolute;
+    width: fit-content;
+    margin-right: auto;
+    padding: 6px 12px;
+    background-color: #3d0912;
+    color: gray;
+    font-family: 'Aeonik';
+    font-size: 20px;
+    font-weight: 1000;
+    border-radius: 0 0 10px 10px;
+}
+.game-play-disabled::before { content: "PLAY";}
+
+.game:hover {
+    transform: scale(1.1) translateY(-15px);
+    filter: drop-shadow(0 0 12px black);
+    z-index: 25;
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.game:hover img {
+    box-shadow: 0 0 0 2px #ffffff;
+}
+
+.column-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d21f3c;
+    justify-content: center;
+    height: 100%;
+    border-bottom: 1px solid white;
+}
+
+.page-column  {
+    justify-content: center;
+    width: clamp(250px,100vw,1200px);
+    height: 100%;
+    border-left: 1px solid white;
+    border-right: 1px solid white;
+    background-color: #9c1e33;
+    display: grid;
+    grid-template-columns: 3fr 1.5fr;
+    gap: 20px;
+}
+
+.page-column-filler  {
+    row-gap: span(5);
+    width: 100%;
+    border-left: 1px solid white;
+}
+
+.page-column-right {
+    width: 100%;
+    border-left: 1px solid white;
+}
+
+.page-column-left {
+    width: 100%;
+}
+
+.navbar  {
+    padding: 0;
+    background-color: #0B0B0E;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar-toggler-icon  {
+  flex-shrink: 0;
+}
+
+.navbar-toggler  {
+  width: 100px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.top-nav  {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.navbar-nav  {
+  background-color: #0B0B0E;
+}
+
+.nav-link  {
+  background-color: #0B0B0E;
+  color: #F2F2F2;
+  font-size: 3vw !important;
+  font-weight: 1000;
+  text-transform: uppercase;
+  transition: color 0.1s;
+}
+
+.nav-link:hover  {
+  color: #d21f3c;
+  transition: color 0.25s;
+}
+
+.nav-link.active  {
+  border-bottom: 1px solid white;
+}
+
+.tab-content {
+
+}
+
+.carousel  {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2.75 / 1;
+  width: 100%;
+  height: auto;
+}
+
+.carousel__bg  {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.carousel__bg img  {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: all .7s;
+}
+
+.carousel__bg img.is-active  {
+  opacity: 1;
+  transition: all .7s;
+}
+
+.embla  {
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    padding: round(3vw, 1px);
+    overflow: hidden;
+}
+
+.embla__viewport  {
+  box-sizing: border-box;
+  position: relative;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.embla__container  {
+  display: flex;
+  height: 100%;
+  touch-action: pan-y pinch-zoom;
+}
+
+.embla__slide  {
+  flex: 0 0 100%;
+  min-width: 0;
+  height: 100%;
+}
+
+.embla__slide img  {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.embla__slide.video-slide img  {
+  display: none;
+  object-fit: contain;
+}
