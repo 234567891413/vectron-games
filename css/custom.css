@@ -42,6 +42,10 @@ button:focus-visible  {
     outline-offset: 2px;
 }
 
+hr {
+  border: 1px solid white;
+}
+
 .header-bar  {
     margin: 0;
     display: flex;
@@ -51,6 +55,22 @@ button:focus-visible  {
     background-color: white;
     justify-content: center;
     align-content: center;
+}
+
+.play {
+  line-height: 1; 
+  justify-self: center;
+  background-color: white;
+  color: #9c1e33;
+  font-size: 80px;
+  padding: 0 10px 15px 10px;
+  align-items: center;
+  font-family: 'Aeonik';
+  font-weight: 700;
+  align-content: center;
+  text-align: center;
+  margin-top: 10%;
+  margin-bottom: 10%;
 }
 
 .header-bar h1 {
@@ -209,6 +229,7 @@ button:focus-visible  {
     justify-content: center;
     height: 100%;
     border-bottom: 1px solid white;
+    border-top: 1px solid white;
 }
 
 .page-column  {
@@ -220,7 +241,7 @@ button:focus-visible  {
     background-color: #9c1e33;
     display: grid;
     grid-template-columns: 3fr 1.5fr;
-    gap: 20px;
+
 }
 
 .page-column-filler  {
@@ -230,11 +251,15 @@ button:focus-visible  {
 }
 
 .page-column-right {
+    text-align: center;
+    align-items: center;
+    padding: 10px;
     width: 100%;
     border-left: 1px solid white;
 }
 
 .page-column-left {
+    padding: 10px;
     width: 100%;
 }
 
@@ -266,6 +291,8 @@ button:focus-visible  {
 }
 
 .nav-link  {
+  padding: 0;
+  margin: 5px;
   background-color: #0B0B0E;
   color: #F2F2F2;
   font-size: 3vw !important;
@@ -281,6 +308,7 @@ button:focus-visible  {
 
 .nav-link.active  {
   border-bottom: 1px solid white;
+
 }
 
 .tab-content {

@@ -1,7 +1,6 @@
 /* parts of the code were taken from embla */
 const rootNode = document.querySelector('.embla');
 const viewportNode = rootNode.querySelector('.embla__viewport');
-const progressNode = document.querySelector('.embla__progress')
 const bg = document.querySelector('.carousel__bg');
 
 const emblaApi = EmblaCarousel(

@@ -12,6 +12,8 @@
     <!-- Awesome Font Library CSS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'; this.onload=null;">
 
+    <link rel="stylesheet" href="./css/game.css">
+
 </head>
 <body>
     <!--nav bar-->
@@ -35,10 +37,50 @@
     <div class="column-page">
         <div class="page-column">
             <div class="page-column-left">
-                text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text<br>text
+                <div class="embla">
+                    <div class="embla__viewport">
+                        <div class="embla__container">
+                            <div class="embla__slide video-slide">
+                                <img src="./images/thefinals_screenshot1.jpg" alt="screenshot">
+                                <video controls >  
+                                    <source src="./video/THE FINALS - Gameplay Trailer.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="embla__slide">
+                                <img src="./images/thefinals_screenshot1.jpg" alt="screenshot">
+                            </div>
+                            <div class="embla__slide">
+                                <img src="./images/thefinals_screenshot2.jpg" alt="screenshot">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="embla-thumbs">
+                    <div class="embla-thumbs__viewport">
+                    <div class="embla-thumbs__container">
+                        <div class="embla-thumbs__slide">
+                        <button id="Button1" type="button" class="embla-thumbs__slide__number">
+                            <img src="./images/video.svg" alt="" style="height: 50%; width: 50%;">
+                        </button>
+                        </div>
+                        <div class="embla-thumbs__slide">
+                        <button id="Button2" type="button" class="embla-thumbs__slide__number">
+                            <img src="./images/thefinals_screenshot1.jpg" alt="screenshot">
+                        </button>
+                        </div>
+                        <div class="embla-thumbs__slide">
+                        <button id="Button3" type="button" class="embla-thumbs__slide__number">
+                            <img src="./images/thefinals_screenshot2.jpg" alt="screenshot">
+                        </button>
+                        </div>
+                    </div>
+                    </div>
+                </div>  
             </div>
             <div class="page-column-right">
-                right
+                <img src="./images/thefinals_thumbnail_small.jpg" alt="" class="thumbnail">
+                <p>THE FINALS is the ultimate free-to-play FPS Game Show. Compete across fast-paced Modes and stunning Arenas, with unparalleled, unscripted destruction that turns the environment into your greatest Weapon. Steal the Show!</p>
+                <button class="play" >play</button>
             </div>
         </div>
     </div>
@@ -69,5 +111,10 @@
     <script src="js/popper.min.js"></script>
     <script src="js/bootstrap-4.4.1.js"></script>
 
+    <!--Load Embla scripts-->
+    <script src="js/embla-carousel.umd.js"></script>
+
+    <!--Initialize Embla-->
+    <script src="./js/embla-screenshots.js"></script>
 </body>
 </html>
